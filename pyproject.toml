@@ -4,6 +4,12 @@ version = "5.0.2a0"
 description = "Nornir Plugin for Nautobot providing centralized inventory and tasks."
 authors = ["Network to Code, LLC <opensource@networktocode.com>"]
 readme = "README.md"
+<<<<<<< HEAD
+=======
+homepage = "https://docs.nautobot.com/projects/nornir-nautobot/en/latest/"
+repository = "https://github.com/nautobot/nornir-nautobot"
+documentation = "https://docs.nautobot.com/projects/nornir-nautobot/en/latest/"
+>>>>>>> 2ef27e5 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 license = "Apache-2.0"
 repository = "https://github.com/nautobot/nornir-nautobot"
 homepage = "https://github.com/nautobot/nornir-nautobot"
@@ -13,16 +19,10 @@ classifiers = [
     "Intended Audience :: Developers",
     "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
-]
-
-include = [
-    # Poetry by default will exclude files that are in .gitignore
-    { path = "nornir-nautobot/static/nornir-nautobot/docs/**/*", format = ["sdist", "wheel"] }
 ]
 
 packages = [
@@ -99,7 +99,7 @@ scrapli = ["nornir-scrapli", "scrapli"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = [

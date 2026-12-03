@@ -266,10 +266,12 @@ def yamllint(context):
 def cli(context):
     """Enter the image to perform troubleshooting or dev work.
 
+    The local flag is set in the container, so `invoke` commands run there directly and do not start Docker again.
+
     Args:
         context (obj): Used to run specific commands
     """
-    dev = f"docker run -it -v {context.nornir_nautobot.pwd}:/local {context.nornir_nautobot.image_name}:{context.nornir_nautobot.image_ver} /bin/bash"
+    dev = f"docker run -it -e INVOKE_NORNIR_NAUTOBOT_LOCAL=True -v {context.nornir_nautobot.pwd}:/local {context.nornir_nautobot.image_name}:{context.nornir_nautobot.image_ver} /bin/bash"
     context.run(f"{dev}", pty=True)
 
 

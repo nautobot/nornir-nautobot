@@ -5,11 +5,17 @@ description = "Nornir Plugin for Nautobot providing centralized inventory and ta
 authors = ["Network to Code, LLC <opensource@networktocode.com>"]
 readme = "README.md"
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 homepage = "https://docs.nautobot.com/projects/nornir-nautobot/en/latest/"
 repository = "https://github.com/nautobot/nornir-nautobot"
 documentation = "https://docs.nautobot.com/projects/nornir-nautobot/en/latest/"
 >>>>>>> 2ef27e5 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+homepage = "https://docs.nautobot.com/projects/nornir-nautobot/en/latest/"
+repository = "https://github.com/nautobot/nornir-nautobot"
+documentation = "https://docs.nautobot.com/projects/nornir-nautobot/en/latest/"
+>>>>>>> 8ba91f8 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 license = "Apache-2.0"
 repository = "https://github.com/nautobot/nornir-nautobot"
 homepage = "https://github.com/nautobot/nornir-nautobot"

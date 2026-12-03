@@ -1,7 +1,10 @@
 {
 <<<<<<< HEAD
+<<<<<<< HEAD
   "$schema": "https://docs.renovatebot.com/renovate-schema.json"
 =======
+=======
+>>>>>>> 8ba91f8 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "packageRules": [
     {
@@ -10,5 +13,8 @@
       "enabled": false
     }
   ]
+<<<<<<< HEAD
 >>>>>>> 2ef27e5 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 8ba91f8 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 }

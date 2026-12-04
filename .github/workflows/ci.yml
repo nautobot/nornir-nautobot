@@ -127,15 +127,7 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-<<<<<<< HEAD
-<<<<<<< HEAD
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
-=======
         python-version: ["3.11", "3.14"]
->>>>>>> 2ef27e5 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
-        python-version: ["3.11", "3.14"]
->>>>>>> 8ba91f8 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
     runs-on: "ubuntu-latest"
     env:
       INVOKE_NORNIR_NAUTOBOT_PYTHON_VER: "${{ matrix.python-version }}"

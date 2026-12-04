@@ -1,7 +1,6 @@
 ---
 dev_addr: "127.0.0.1:8001"
-edit_uri: "edit/main/nornir-nautobot/docs"
-site_dir: "nornir-nautobot/static/nornir-nautobot/docs"
+edit_uri: "edit/develop/docs"
 site_name: "Nornir Nautobot Documentation"
 site_url: "https://docs.nautobot.com/projects/nornir-nautobot/en/latest/"
 repo_url: "https://github.com/nautobot/nornir-nautobot"
@@ -107,7 +106,7 @@ plugins:
         python:
           paths: ["."]
           options:
-            heading_level: 1
+            heading_level: 2
             show_root_heading: true
             show_root_members_full_path: true
             show_source: false
@@ -177,6 +176,7 @@ nav:
       - Uninstall: "admin/uninstall.md"
       - Release Notes:
           - Release Notes: "admin/release_notes/index.md"
+          - v5.0: "admin/release_notes/version_5.0.md"
           - v4.4: "admin/release_notes/version_4.4.md"
           - v4.3: "admin/release_notes/version_4.3.md"
           - v4.2: "admin/release_notes/version_4.2.md"
@@ -195,8 +195,10 @@ nav:
   - Developer Guide:
       - Extending the Library: "dev/extending.md"
       - Contributing to the Library: "dev/contributing.md"
+      - Code Reference: "dev/code_reference.md"
       - Development Environment: "dev/dev_environment.md"
       - Release Checklist: "dev/release_checklist.md"
       - Architecture Design Records: "dev/arch_decision.md"
       - Migrating to v3: "dev/migrating_to_v3.md"
+      - Migrating from v4 to v5: "dev/migrating_v4_to_v5.md"
   - Nautobot Docs Home ↗︎: "https://docs.nautobot.com/"

@@ -47,15 +47,15 @@ def get_device_facts(
         task: Nornir Task object.
         command_specifications: Dictionary of command specifications. (All YAML files content.)
         section_instructions: List of Section instances. (Specify what to include, exclude and schema for validation)
-        jinja_env: A fully configured jinja2 environment
-        logger: Logger object to use for logging.
-        framework: The framework to use for the dispatcher E.g. "netmiko".
-        parsing_kwargs: Dictionary with parsing information (attributes).
-        *args: Additional positional arguments to pass to the method.
-        **kwargs: Additional keyword arguments to pass to the method.
+        jinja_env (jinja2.Environment): A fully configured jinja2 environment
+        logger (logging.Logger): Logger object to use for logging.
+        framework (str): The framework to use for the dispatcher E.g. "netmiko".
+        parsing_kwargs (dict): Dictionary with parsing information (attributes).
+        *args (Any): Additional positional arguments to pass to the method.
+        **kwargs (Any): Additional keyword arguments to pass to the method.
 
     Returns:
-        Result: Nornir Task result object.
+        (Result): Nornir Task result object.
     """
     # Inventory based facts (pre-defined or discovered)
     facts = {

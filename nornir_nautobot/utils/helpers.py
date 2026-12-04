@@ -55,7 +55,7 @@ def is_truthy(arg):
 
     Args:
         arg (str): Truthy string (True values are y, yes, t, true, on and 1; false values are n, no,
-        f, false, off and 0. Raises ValueError if val is anything else.
+            f, false, off and 0. Raises ValueError if val is anything else.
 
     Examples:
         >>> is_truthy('yes')
@@ -106,7 +106,7 @@ def command_to_filename(command, replacement="_"):
         replacement (str): The character to use as a substitute for illegal or special characters. Default is underscore ('_').
 
     Returns:
-        str: A sanitized, ASCII-only, filesystem-safe version of the command string suitable for use as a filename.
+        (str): A sanitized, ASCII-only, filesystem-safe version of the command string suitable for use as a filename.
     """
     # 1. Normalize Unicode characters (e.g., accented characters to ASCII equivalents)
     #    and then ignore non-ASCII. This handles many international characters.
@@ -140,14 +140,14 @@ def parse_textfsm(
     Parse command output using TextFSM.
 
     Args:
-        platform: Network OS / driver name.
-        command: Command string.
-        data: Raw command output.
-        templates_dir: Directory containing TextFSM templates.
-        logger: Optional logger for debug output.
+        platform (str): Network OS / driver name.
+        command (str): Command string.
+        data (str): Raw command output.
+        templates_dir (str): Directory containing TextFSM templates.
+        logger (logging.Logger): Optional logger for debug output.
 
     Returns:
-        Parsed output as a list of dicts.
+        (list[dict]): Parsed output as a list of dicts.
     """
     parsed_output = parse_output_fsm(
         platform=platform,
@@ -179,14 +179,14 @@ def parse_ttp(
     Parse command output using TTP.
 
     Args:
-        platform: Network OS / driver name.
-        command: Command string.
-        data: Raw command output.
-        templates_files: Mapping of template filenames to template content.
-        logger: Optional logger for debug output.
+        platform (str): Network OS / driver name.
+        command (str): Command string.
+        data (str): Raw command output.
+        templates_files (dict): Mapping of template filenames to template content.
+        logger (logging.Logger): Optional logger for debug output.
 
     Returns:
-        Parsed output as Python data.
+        (Any): Parsed output as Python data.
     """
     template_name = f"{platform}_{command.replace(' ', '_')}.ttp"
     parser = parse_output_ttp(data=data, template=templates_files[template_name])

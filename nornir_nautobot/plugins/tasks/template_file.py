@@ -34,13 +34,14 @@ def template_file(  # pylint: disable=too-many-arguments,too-many-positional-arg
         path: path to dir with templates
         jinja_filters: jinja filters to enable. Defaults to nornir.config.jinja2.filters
         jinja_env: A fully configured jinja2 environment
-        obj: An object to pass to the template context
-        logger: Logger to use for logging errors
+        obj (Any): An object to pass to the template context
+        logger (logging.Logger): Logger to use for logging errors
         **kwargs: additional data to pass to the template
 
     Returns:
         Result object with the following attributes set:
-          * result (``string``): rendered string
+
+            * result (`string`): rendered string
     """
     jinja_filters = jinja_filters or {}
     path = os.path.abspath(path)

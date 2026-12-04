@@ -25,11 +25,11 @@ def dispatcher(  # pylint: disable=too-many-arguments,too-many-locals
     Args:
         task: Nornir Task object.
         method: The string value of the method to dynamically find.
-        logger: Logger object to use for logging.
-        obj: The Nautobot object passed to the method.
-        framework: The framework to use for the dispatcher E.g. "netmiko", "napalm".
-        *args: Additional positional arguments to pass to the method.
-        **kwargs: Additional keyword arguments to pass to the method.
+        logger (logging.Logger): Logger object to use for logging.
+        obj (Device): The Nautobot object passed to the method.
+        framework (str): The framework to use for the dispatcher E.g. "netmiko", "napalm".
+        *args (Any): Additional positional arguments to pass to the method.
+        **kwargs (Any): Additional keyword arguments to pass to the method.
 
     Returns:
         Result: Nornir Task result object.

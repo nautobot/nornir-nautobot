@@ -462,11 +462,11 @@ class NapalmDefault(DispatcherMixin):
             task (Task): Nornir Task.
             logger (logging.Logger): Logger that may be a Nautobot Jobs or Python logger.
             obj (Device): A Nautobot Device Django ORM object instance.
-            command: A Napalm getter to execute.
+            command (str): A Napalm getter to execute.
             command_file_path (str): The path to the command output file located in the Git repository.
             force_offline (bool): When True, read the output from ``command_file_path`` without consulting the
                 device's ``offline_commands`` config context or custom field. Defaults to False.
-            kwargs: Additional arguments to pass to the napalm_get task.
+            kwargs (Any): Additional arguments to pass to the napalm_get task.
         """
         logger.debug(f"Executing get_command for {task.host.name} on {task.host.platform}")
 
@@ -505,11 +505,11 @@ class NapalmDefault(DispatcherMixin):
             task (Task): Nornir Task.
             logger (logging.Logger): Logger that may be a Nautobot Jobs or Python logger.
             obj (Device): A Nautobot Device Django ORM object instance.
-            command_list:
+            command_list (list[str] | list[tuple[str, str]]):
                 - In online mode, a list of Napalm getters to execute.
                 - In offline mode (Git), a list of (getter, file location) tuples
                   pointing to stored getter output files in the Git repo.
-            kwargs: Additional arguments to pass to the napalm_get task.
+            kwargs (Any): Additional arguments to pass to the napalm_get task.
         """
         logger.debug(f"Executing get_commands for {task.host.name} on {task.host.platform}")
 
@@ -879,11 +879,11 @@ class NetmikoDefault(DispatcherMixin):
             task (Task): Nornir Task.
             logger (logging.Logger): Logger that may be a Nautobot Jobs or Python logger.
             obj (Device): A Nautobot Device Django ORM object instance.
-            command: A command to execute.
+            command (str): A command to execute.
             command_file_path (str): The path to the command output file located in the Git repository.
             force_offline (bool): When True, read the output from ``command_file_path`` without consulting the
                 device's ``offline_commands`` config context or custom field. Defaults to False.
-            kwargs: Additional arguments to pass to the netmiko_send_command task.
+            kwargs (Any): Additional arguments to pass to the netmiko_send_command task.
         """
         logger.debug(f"Executing get_command for {task.host.name} on {task.host.platform}")
         use_offline = force_offline or cls._offline_commands(obj)
@@ -947,7 +947,7 @@ class NetmikoDefault(DispatcherMixin):
                 - In online mode (Netmiko), a list of command strings to execute on the device.
                 - In offline mode (Git), a list of (command_label, file location) tuples
                   pointing to stored command output files in the Git repo.
-            kwargs: Additional arguments to pass to the netmiko_send_command task.
+            kwargs (Any): Additional arguments to pass to the netmiko_send_command task.
         """
         logger.debug(f"Executing get_commands for {task.host.name} on {task.host.platform}")
         command_results = {}
@@ -1107,11 +1107,11 @@ class ScrapliDefault(DispatcherMixin):
             task (Task): Nornir Task.
             logger (logging.Logger): Logger that may be a Nautobot Jobs or Python logger.
             obj (Device): A Nautobot Device Django ORM object instance.
-            command: A command to execute.
+            command (str): A command to execute.
             command_file_path (str): The path to the command output file located in the Git repository.
             force_offline (bool): When True, read the output from ``command_file_path`` without consulting the
                 device's ``offline_commands`` config context or custom field. Defaults to False.
-            kwargs: Additional arguments to pass to the scrapli_send_command task.
+            kwargs (Any): Additional arguments to pass to the scrapli_send_command task.
         """
         logger.debug(f"Executing get_command for {task.host.name} on {task.host.platform}")
 
@@ -1156,11 +1156,11 @@ class ScrapliDefault(DispatcherMixin):
             task (Task): Nornir Task.
             logger (logging.Logger): Logger that may be a Nautobot Jobs or Python logger.
             obj (Device): A Nautobot Device Django ORM object instance.
-            command_list:
+            command_list (list[str] | list[tuple[str, str]]):
                 - In online mode, a list of command strings to execute on the device.
                 - In offline mode (Git), a list of (command, file location) tuples
                   pointing to stored command output files in the Git repo.
-            kwargs: Additional arguments to pass to the scrapli_send_commands task.
+            kwargs (Any): Additional arguments to pass to the scrapli_send_commands task.
         """
         logger.debug(f"Executing get_commands for {task.host.name} on {task.host.platform}")
         command_results = {}
